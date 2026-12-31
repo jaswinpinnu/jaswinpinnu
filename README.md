@@ -128,12 +128,6 @@ A responsive e-commerce application designed for desktop and mobile users, with 
 
 <div align="center">
 
-<a href="https://github.com/jaswinpinnu">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=jaswinpinnu&show_icons=true&hide_border=true&bg_color=0d1117&title_color=d17a9b&icon_color=d17a9b&text_color=e8dce2&rank_icon=github" alt="Jaswin's GitHub statistics" />
-</a>
-<a href="https://github.com/jaswinpinnu">
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=jaswinpinnu&layout=compact&hide_border=true&bg_color=0d1117&title_color=d17a9b&text_color=e8dce2" alt="Most used languages" />
-</a>
 
 <br/>
 
